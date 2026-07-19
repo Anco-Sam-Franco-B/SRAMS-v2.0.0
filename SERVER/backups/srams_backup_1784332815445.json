@@ -1,0 +1,290 @@
+{
+  "roles": [
+    {
+      "id": "79e35799-5ebc-4c10-a938-c2eecdb4b5aa",
+      "name": "Admin",
+      "created_at": "2026-07-13T14:12:16.096Z"
+    },
+    {
+      "id": "6f7daf9d-969d-4e22-a6ff-79c466bcabd1",
+      "name": "Teacher",
+      "created_at": "2026-07-13T14:12:16.401Z"
+    },
+    {
+      "id": "f8a13ac3-a8f1-4390-bd26-56246cdd9ea4",
+      "name": "Class Teacher",
+      "created_at": "2026-07-13T14:12:16.708Z"
+    },
+    {
+      "id": "13e78252-4b3f-443d-b4d5-17ae6fa3997e",
+      "name": "Student",
+      "created_at": "2026-07-13T14:12:17.006Z"
+    },
+    {
+      "id": "06f68959-1e39-40ac-a594-a7e9df862f05",
+      "name": "Visitor",
+      "created_at": "2026-07-13T14:12:17.311Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "ae6ffa93-8970-4b73-bcb3-3b9811d570d9",
+      "role_id": "6f7daf9d-969d-4e22-a6ff-79c466bcabd1",
+      "first_name": "Byiringiro",
+      "last_name": "Sam Franco",
+      "email": "ancosamfranco250@gmail.com",
+      "password_hash": "$2b$12$JDuM9BDmTYITuUP6Fk8kPel5tc4sdKhW7SQUECxLZebQXXdubRpN2",
+      "is_active": true,
+      "created_at": "2026-07-13T14:14:52.150Z",
+      "verification_token": "323e1b0a5f94e750e23ac5bfadaaed23daf86ed6f259ac8ee6e6252b7c55e82e",
+      "email_verified": false,
+      "reset_token": "97b895fd571a50f0269b12a92cf445ff77f938d04e97f12e09fe28481db0f07a",
+      "reset_token_expires": "2026-07-16T19:42:07.377Z",
+      "login_attempts": 0,
+      "locked_until": null,
+      "last_login_at": "2026-07-17T15:19:07.121Z",
+      "two_factor_enabled": false,
+      "two_factor_secret": null,
+      "two_factor_method": null,
+      "password_changed_at": null,
+      "phone": null,
+      "avatar_url": null
+    },
+    {
+      "id": "7286eff2-2126-4c78-b983-18a8f5c5ef7b",
+      "role_id": "79e35799-5ebc-4c10-a938-c2eecdb4b5aa",
+      "first_name": "System",
+      "last_name": "Administrator",
+      "email": "admin@srams.com",
+      "password_hash": "$2b$12$6hHNTD7Z7UxXWCoBsozCSOemzFUqQSnJ92InBITuZILuiEYtDZPce",
+      "is_active": true,
+      "created_at": "2026-07-13T14:12:18.692Z",
+      "verification_token": null,
+      "email_verified": true,
+      "reset_token": null,
+      "reset_token_expires": null,
+      "login_attempts": 0,
+      "locked_until": null,
+      "last_login_at": "2026-07-17T15:17:25.601Z",
+      "two_factor_enabled": false,
+      "two_factor_secret": null,
+      "two_factor_method": null,
+      "password_changed_at": null,
+      "phone": null,
+      "avatar_url": null
+    }
+  ],
+  "teachers": [
+    {
+      "id": "43a92f07-434c-4cb7-8e11-0d51fcdea432",
+      "trade_id": null,
+      "user_id": "ae6ffa93-8970-4b73-bcb3-3b9811d570d9",
+      "employee_no": null
+    }
+  ],
+  "students": [
+    {
+      "id": "2bcd6af6-b04a-4763-af2d-370b8f9ab0cd",
+      "admission_no": "ADM-2026-0001",
+      "class_id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "first_name": "Byiringiro",
+      "last_name": "Franco",
+      "email": "ancosamfranco250@gmail.com",
+      "is_active": true,
+      "gender": "Male",
+      "country": null,
+      "nationality": "Rwandan",
+      "phone": "0792411359",
+      "date_of_birth": "2026-07-21T22:00:00.000Z",
+      "created_at": "2026-07-14T03:15:54.879Z",
+      "pin_hash": "$2b$12$4DCW3DbOtR4uMZbaLbTmu.rGl8JIfKSL8oeGUKtKJls20gGQdb8O.",
+      "pin_attempts": 0,
+      "pin_locked_until": null,
+      "user_id": "ae6ffa93-8970-4b73-bcb3-3b9811d570d9",
+      "pin_changed_at": null
+    }
+  ],
+  "classes": [
+    {
+      "id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "name": "SOD 3",
+      "level": "L3",
+      "capacity": 40
+    }
+  ],
+  "subjects": [
+    {
+      "id": "ce489f35-5148-4a6e-ba4f-c4a43e5d4214",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "class_id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "code": "SWDJF301",
+      "name": "Apply JavaScript Fundamentals",
+      "weight": "100.00"
+    }
+  ],
+  "marks": [
+    {
+      "id": "340c2490-d076-4ae5-890e-ef1c73d3963a",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "teacher_id": "43a92f07-434c-4cb7-8e11-0d51fcdea432",
+      "assessment_id": "c9d94794-8758-442d-a89e-be8e164067e7",
+      "student_id": "2bcd6af6-b04a-4763-af2d-370b8f9ab0cd",
+      "marks": "89.00",
+      "status": "verified",
+      "submitted_by": "ae6ffa93-8970-4b73-bcb3-3b9811d570d9",
+      "submitted_at": "2026-07-16T18:49:22.467Z",
+      "verified_by": "7286eff2-2126-4c78-b983-18a8f5c5ef7b",
+      "verified_at": "2026-07-16T18:50:16.412Z",
+      "rejected_by": null,
+      "rejected_at": null,
+      "rejection_reason": null
+    }
+  ],
+  "attendance": [],
+  "trade": [
+    {
+      "id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "code": "SOD",
+      "name": "Software Development",
+      "created_at": "2026-07-14T02:42:04.792Z"
+    }
+  ],
+  "academic_years": [
+    {
+      "id": "fee86a57-3509-4d6f-a70b-0a64c1e3e9df",
+      "name": "2025-2026",
+      "start_date": "2026-07-19T22:00:00.000Z",
+      "end_date": "2026-07-13T22:00:00.000Z",
+      "is_current": true
+    }
+  ],
+  "terms": [
+    {
+      "id": "124d3c22-fa76-4353-b1ba-782fda355100",
+      "academic_year_id": "fee86a57-3509-4d6f-a70b-0a64c1e3e9df",
+      "name": "Term 1",
+      "start_date": "2026-07-22T22:00:00.000Z",
+      "end_date": "2026-07-28T22:00:00.000Z",
+      "is_current": true
+    }
+  ],
+  "assessments": [
+    {
+      "id": "c9d94794-8758-442d-a89e-be8e164067e7",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "teacher_id": "43a92f07-434c-4cb7-8e11-0d51fcdea432",
+      "subject_id": "ce489f35-5148-4a6e-ba4f-c4a43e5d4214",
+      "term_id": "124d3c22-fa76-4353-b1ba-782fda355100",
+      "title": "Mid-Term Exam 2026",
+      "total_marks": "100.00",
+      "created_at": "2026-07-16T15:28:12.332Z"
+    }
+  ],
+  "grading_system": [
+    {
+      "id": "b1e5d569-d9ba-4e5f-86e7-ef5c09d04440",
+      "grade": "A",
+      "min_mark": "90.00",
+      "max_mark": "100.00",
+      "remarks": "Excellent"
+    }
+  ],
+  "report_cards": [
+    {
+      "id": "37c2a552-9b6d-4b67-9d53-3f75b21de82f",
+      "student_id": "2bcd6af6-b04a-4763-af2d-370b8f9ab0cd",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "term_id": "124d3c22-fa76-4353-b1ba-782fda355100",
+      "total_marks": "88.00",
+      "average": "88.00",
+      "position": 1,
+      "teacher_comment": null,
+      "created_at": "2026-07-16T18:12:53.058Z",
+      "grade": null,
+      "division": null,
+      "gpa": null,
+      "head_teacher_comment": null,
+      "published": false,
+      "published_at": null
+    }
+  ],
+  "student_promotions": [],
+  "teacher_subjects": [],
+  "timetables": [
+    {
+      "id": "3d3cb974-864a-4d12-8a11-1961f2026e1b",
+      "class_id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "subject_id": "ce489f35-5148-4a6e-ba4f-c4a43e5d4214",
+      "teacher_id": "43a92f07-434c-4cb7-8e11-0d51fcdea432",
+      "classroom_id": "87e89d98-94a1-42c3-b66e-fcb264b5fedc",
+      "academic_year_id": "fee86a57-3509-4d6f-a70b-0a64c1e3e9df",
+      "term_id": "124d3c22-fa76-4353-b1ba-782fda355100",
+      "day_of_week": "Monday",
+      "start_time": "08:00:00",
+      "end_time": "10:30:00",
+      "created_at": "2026-07-14T03:43:09.151Z"
+    },
+    {
+      "id": "8acbf02c-5f60-4d93-9ead-fd8b6c73019a",
+      "class_id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "subject_id": "ce489f35-5148-4a6e-ba4f-c4a43e5d4214",
+      "teacher_id": "43a92f07-434c-4cb7-8e11-0d51fcdea432",
+      "classroom_id": "87e89d98-94a1-42c3-b66e-fcb264b5fedc",
+      "academic_year_id": "fee86a57-3509-4d6f-a70b-0a64c1e3e9df",
+      "term_id": "124d3c22-fa76-4353-b1ba-782fda355100",
+      "day_of_week": "Tuesday",
+      "start_time": "11:00:00",
+      "end_time": "12:20:00",
+      "created_at": "2026-07-14T03:55:04.027Z"
+    },
+    {
+      "id": "166bfc1a-9092-4e4a-b4dd-3b84137ff7c4",
+      "class_id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "subject_id": "ce489f35-5148-4a6e-ba4f-c4a43e5d4214",
+      "teacher_id": "43a92f07-434c-4cb7-8e11-0d51fcdea432",
+      "classroom_id": "87e89d98-94a1-42c3-b66e-fcb264b5fedc",
+      "academic_year_id": "fee86a57-3509-4d6f-a70b-0a64c1e3e9df",
+      "term_id": "124d3c22-fa76-4353-b1ba-782fda355100",
+      "day_of_week": "Monday",
+      "start_time": "14:00:00",
+      "end_time": "15:00:00",
+      "created_at": "2026-07-14T03:51:25.889Z"
+    },
+    {
+      "id": "55078085-65a9-411b-bd31-29e6b691a2d3",
+      "class_id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "subject_id": "ce489f35-5148-4a6e-ba4f-c4a43e5d4214",
+      "teacher_id": "43a92f07-434c-4cb7-8e11-0d51fcdea432",
+      "classroom_id": "87e89d98-94a1-42c3-b66e-fcb264b5fedc",
+      "academic_year_id": "fee86a57-3509-4d6f-a70b-0a64c1e3e9df",
+      "term_id": "124d3c22-fa76-4353-b1ba-782fda355100",
+      "day_of_week": "Wednesday",
+      "start_time": "09:00:00",
+      "end_time": "10:30:00",
+      "created_at": "2026-07-14T17:13:29.059Z"
+    }
+  ],
+  "file_uploads": [
+    {
+      "id": "4d941208-19e9-40d2-acf7-c0db89fe727b",
+      "entity_type": "assessment",
+      "entity_id": "c9d94794-8758-442d-a89e-be8e164067e7",
+      "file_name": "1784223042097-798272132.pdf",
+      "file_url": "uploads/documents/1784223042097-798272132.pdf",
+      "file_type": "application/pdf",
+      "file_size": 267340,
+      "uploaded_by": "7286eff2-2126-4c78-b983-18a8f5c5ef7b",
+      "created_at": "2026-07-16T15:29:28.647Z"
+    }
+  ],
+  "teacher_performance": [],
+  "admission_sequences": [
+    {
+      "id": 1,
+      "admission_year": 2026,
+      "last_number": 1
+    }
+  ]
+}

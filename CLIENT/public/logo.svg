@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none">
+  <!-- Shield shape - security & trust -->
+  <defs>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="48" y2="48">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0" y1="0" x2="20" y2="20">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shield base -->
+  <path d="M24 2L4 12v14c0 11 8.5 21.4 20 24 11.5-2.6 20-13 20-24V12L24 2z" fill="url(#shieldGrad)"/>
+
+  <!-- Book/education symbol inside shield -->
+  <path d="M14 18v12c0 2 4.5 5 10 5s10-3 10-5V18" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M24 35V20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <path d="M14 18c0-2 4.5-4 10-4s10 2 10 4" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- AI circuit node -->
+  <circle cx="24" cy="26" r="3" fill="url(#aiGrad)"/>
+  <line x1="24" y1="23" x2="24" y2="18" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="21" y1="26" x2="16" y2="26" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="27" y1="26" x2="32" y2="26" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="16" cy="26" r="1.5" fill="#06b6d4"/>
+  <circle cx="32" cy="26" r="1.5" fill="#06b6d4"/>
+  <circle cx="24" cy="18" r="1.5" fill="#06b6d4"/>
+
+  <!-- Text: SRAMS -->
+  <text x="60" y="38" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#0f172a" letter-spacing="-1">SRAMS</text>
+
+  <!-- Tagline -->
+  <text x="60" y="52" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="8" fill="#64748b" letter-spacing="0.5">Student Records &amp; Academic Management</text>
+</svg>

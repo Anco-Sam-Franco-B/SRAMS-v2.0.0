@@ -1,0 +1,57 @@
+{
+  "name": "srams-api",
+  "version": "1.0.1",
+  "description": "Student Records and Academic Management System (SRAMS) RestFull API",
+  "keywords": [
+    "SRAMS"
+  ],
+  "homepage": "https://github.com/Anco-Sam-Franco-B/SRAMS-v1.0.0#readme",
+  "bugs": {
+    "url": "https://github.com/Anco-Sam-Franco-B/SRAMS-v1.0.0/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anco-Sam-Franco-B/SRAMS-v1.0.0.git"
+  },
+  "license": "ISC",
+  "author": "Sam Franco BYIRINGIRO",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "chalk": "^5.6.2",
+    "cli-progress": "^3.12.0",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "express-validator": "^7.2.1",
+    "fs-extra": "^11.3.6",
+    "handlebars": "^4.7.9",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.11.0",
+    "multer": "^2.2.0",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^9.0.3",
+    "pg": "^8.22.0",
+    "puppeteer-core": "^24.10.0",
+    "socket.io": "^4.8.0",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1",
+    "uuid": "^14.0.1",
+    "winston": "^3.19.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "jest": "^30.0.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.0.0"
+  }
+}

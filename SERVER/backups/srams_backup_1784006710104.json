@@ -1,0 +1,129 @@
+{
+  "roles": [
+    {
+      "id": "79e35799-5ebc-4c10-a938-c2eecdb4b5aa",
+      "name": "Admin",
+      "created_at": "2026-07-13T14:12:16.096Z"
+    },
+    {
+      "id": "6f7daf9d-969d-4e22-a6ff-79c466bcabd1",
+      "name": "Teacher",
+      "created_at": "2026-07-13T14:12:16.401Z"
+    },
+    {
+      "id": "f8a13ac3-a8f1-4390-bd26-56246cdd9ea4",
+      "name": "Class Teacher",
+      "created_at": "2026-07-13T14:12:16.708Z"
+    },
+    {
+      "id": "13e78252-4b3f-443d-b4d5-17ae6fa3997e",
+      "name": "Student",
+      "created_at": "2026-07-13T14:12:17.006Z"
+    },
+    {
+      "id": "06f68959-1e39-40ac-a594-a7e9df862f05",
+      "name": "Visitor",
+      "created_at": "2026-07-13T14:12:17.311Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "ae6ffa93-8970-4b73-bcb3-3b9811d570d9",
+      "role_id": "6f7daf9d-969d-4e22-a6ff-79c466bcabd1",
+      "first_name": "Byiringiro",
+      "last_name": "Sam Franco",
+      "email": "ancosamfranco250@gmail.com",
+      "password_hash": "$2b$12$JDuM9BDmTYITuUP6Fk8kPel5tc4sdKhW7SQUECxLZebQXXdubRpN2",
+      "is_active": true,
+      "created_at": "2026-07-13T14:14:52.150Z",
+      "verification_token": "323e1b0a5f94e750e23ac5bfadaaed23daf86ed6f259ac8ee6e6252b7c55e82e",
+      "email_verified": false,
+      "reset_token": "7a6947e4239af860b7057a608eeba226a37d7d0cf4ab986f3fd67eae7931bf3e",
+      "reset_token_expires": "2026-07-14T05:12:16.463Z",
+      "login_attempts": 0,
+      "locked_until": null,
+      "last_login_at": "2026-07-14T03:14:35.701Z",
+      "two_factor_enabled": false,
+      "two_factor_secret": null,
+      "two_factor_method": null,
+      "password_changed_at": null,
+      "phone": null,
+      "avatar_url": null
+    },
+    {
+      "id": "7286eff2-2126-4c78-b983-18a8f5c5ef7b",
+      "role_id": "79e35799-5ebc-4c10-a938-c2eecdb4b5aa",
+      "first_name": "System",
+      "last_name": "Administrator",
+      "email": "admin@srams.com",
+      "password_hash": "$2b$12$6hHNTD7Z7UxXWCoBsozCSOemzFUqQSnJ92InBITuZILuiEYtDZPce",
+      "is_active": true,
+      "created_at": "2026-07-13T14:12:18.692Z",
+      "verification_token": null,
+      "email_verified": true,
+      "reset_token": null,
+      "reset_token_expires": null,
+      "login_attempts": 0,
+      "locked_until": null,
+      "last_login_at": "2026-07-14T03:17:41.621Z",
+      "two_factor_enabled": false,
+      "two_factor_secret": null,
+      "two_factor_method": null,
+      "password_changed_at": null,
+      "phone": null,
+      "avatar_url": null
+    }
+  ],
+  "teachers": [
+    {
+      "id": "43a92f07-434c-4cb7-8e11-0d51fcdea432",
+      "trade_id": null,
+      "user_id": "ae6ffa93-8970-4b73-bcb3-3b9811d570d9",
+      "employee_no": null
+    }
+  ],
+  "students": [
+    {
+      "id": "2bcd6af6-b04a-4763-af2d-370b8f9ab0cd",
+      "admission_no": "ADM-2026-0001",
+      "class_id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "first_name": "Byiringiro",
+      "last_name": "Franco",
+      "email": "ancosamfranco250@gmail.com",
+      "is_active": true,
+      "gender": "Male",
+      "country": null,
+      "nationality": "Rwandan",
+      "phone": "0792411359",
+      "date_of_birth": "2026-07-21T22:00:00.000Z",
+      "created_at": "2026-07-14T03:15:54.879Z",
+      "pin_hash": "$2b$12$4DCW3DbOtR4uMZbaLbTmu.rGl8JIfKSL8oeGUKtKJls20gGQdb8O.",
+      "pin_attempts": 0,
+      "pin_locked_until": null,
+      "user_id": "ae6ffa93-8970-4b73-bcb3-3b9811d570d9",
+      "pin_changed_at": null
+    }
+  ],
+  "classes": [
+    {
+      "id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "name": "SOD 3",
+      "level": "L3",
+      "capacity": 40
+    }
+  ],
+  "subjects": [
+    {
+      "id": "ce489f35-5148-4a6e-ba4f-c4a43e5d4214",
+      "trade_id": "c55071cb-7311-4f0e-935e-93ea0675e82c",
+      "class_id": "d5f1188b-64c5-4547-a3a2-cad689969358",
+      "code": "SWDJF301",
+      "name": "Apply JavaScript Fundamentals",
+      "weight": "100.00"
+    }
+  ],
+  "marks": [],
+  "attendance": []
+}
